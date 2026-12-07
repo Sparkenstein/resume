@@ -76,14 +76,15 @@
 )
 
 = Summary
-Founding engineer and hands-on tech lead with 10 years building production systems across AI, ed-tech, and developer tooling; most recently built an enterprise AI platform's real-time voice and roleplay pipeline end to end. Open-source author (5,000+ GitHub stars, \#1 on HackerNews) and Deno contributor, fluent across Rust/Node, React, LLM integrations, and multi-cloud infra.
+Lead software engineer and former founding engineer with 10 years building production systems across AI, ed-tech, and developer tooling; most recently built an enterprise AI platform's real-time voice and roleplay pipeline end to end. Open-source author (6,000+ GitHub stars, \#1 on HackerNews) and Deno contributor, fluent across Rust/Node, React, LLM integrations, and multi-cloud infra.
 
 = Skills
 #pad(top: 0.3em, bottom: 0.4em)[
-  *Languages:* JavaScript, TypeScript, Rust, Python, Bash \
-  *Frameworks:* React, Next.js, Angular, Svelte, Astro, Tauri, Node.js, Axum, Tokio, FastAPI, GraphQL \
-  *AI:* Gemini Live API, OpenAI API, real-time voice pipelines, speech-to-text, LLM translation, persona design \
-  *Tools & Cloud:* AWS, GCP, Docker, Podman, Postgres, MongoDB, Linux, Git
+  *Languages:* TypeScript, JavaScript, Rust, Python \
+  *Frontend:* React, Next.js, Svelte, Astro, Tauri \
+  *Backend & Data:* Node.js, GraphQL, FastAPI, Axum, Tokio, PostgreSQL, MongoDB, Redis, WebSockets \
+  *AI:* Gemini Live API, OpenAI API, real-time voice, agentic workflows, LLM-as-judge evaluation \
+  *Architecture & Cloud:* AWS, GCP, Docker, multi-tenant systems, API caching, load testing (k6)
 ]
 
 = Experience
@@ -93,7 +94,7 @@ Founding engineer and hands-on tech lead with 10 years building production syste
   project: "reps.ai",
   date: "Feb 2025 - Present",
   details: [
-    - Built the real-time voice roleplay engine on Gemini Live and OpenAI with transcription, translation, and personas; 350ms p50 / 600ms p95 time-to-first-audio, measured end to end over 30 conversation turns.
+    - Built the real-time voice roleplay engine on Gemini Live and OpenAI with transcription, translation, and personas; typically \~800ms to first audio.
     - Designed an AI pipeline that drafts, reviews, and judges roleplays, cutting creation time from 2 days to minutes.
     - Built an agentic pipeline migrating a 200K-LOC legacy UI to a modern design system across web, iOS, and Android codebases, with configurable human-review checkpoints; 20% migrated to date.
   ]
@@ -115,7 +116,7 @@ Founding engineer and hands-on tech lead with 10 years building production syste
   date: "Mar 2020 - Nov 2022",
   details: [
     - Built 3 core ed-tech platforms (onboarding portal, student dashboard, LMS) in React, Python, Astro, and Svelte; scaled the LMS to 2,500 concurrent students per live lecture.
-    - Authored all core technical courses and mentored 5,000+ students; 2,500+ placed in engineering roles.
+    - Authored all core technical courses, taken by 5,000+ students.
   ]
 )
 
@@ -124,7 +125,8 @@ Founding engineer and hands-on tech lead with 10 years building production syste
   project: "Syngenta (Growerhub, Cropwise)",
   date: "Oct 2018 - Mar 2020",
   details: [
-    - Founding engineer on Growerhub, Syngenta's farmer-facing app, and early contributor to Cropwise during the platform transition (Cropwise now covers 180M+ acres globally); shipped 2 full-stack apps with geospatial mapping and image-processing pipelines for field-level crop analytics.
+    - Founding engineer on Growerhub, Syngenta's farmer-facing app; helped build the early Cropwise platform, which now covers 180M+ acres globally.
+    - Shipped 2 full-stack apps with geospatial mapping and image processing for field-level crop analytics.
   ]
 )
 
@@ -138,24 +140,12 @@ Founding engineer and hands-on tech lead with 10 years building production syste
   ]
 )
 
-= Key Projects & Open Source
+= Open Source | 6,000+ GitHub stars across projects
 
-#exp(
-  role: "Author",
-  project: link("https://github.com/fosslife/devtools-x")[DevTools-X] + " & " + link("https://github.com/fosslife/delta")[Delta],
-  date: "Open Source  •  60+ projects",
-  details: [
-    - *DevTools-X:* Cross-platform desktop toolbox for developers built with React and Rust (Tauri); reached \#1 on HackerNews and 5,000+ GitHub stars across projects.
-    - *Delta:* Multi-cloud (S3, GCS, R2) file uploader and URL shortener, built for horizontal multi-region scale.
-  ]
-)
-
-#exp(
-  role: "Contributor",
-  project: link("https://github.com/denoland/deno")[denoland/deno],
-  date: "TypeScript/JavaScript Runtime",
-  details: [
-    - Fixed #link("https://github.com/denoland/deno/pull/7017")[`URLSearchParams.toString()`] browser parity, added #link("https://github.com/denoland/deno/pull/8462")[`cargo-deny`] CI, and wrote #link("https://github.com/denoland/deno/pull/6998")[zsh completion docs].
-  ]
-)
-
+#pad(left: 0.5em, top: 0.2em)[
+    - #link("https://github.com/fosslife/devtools-x")[*DevTools-X*] (1.5K stars): cross-platform desktop toolbox for developers, built with React and Rust (Tauri); reached \#1 on Hacker News.
+    - #link("https://github.com/fosslife/awesome-ricing")[*Awesome Ricing*] (4.6K stars): curated list of tools for customizing Linux desktops.
+    - #link("https://github.com/fosslife/delta")[*Delta:*] multi-cloud (S3, GCS, R2) file uploader and URL shortener, built for horizontal multi-region scale.
+    - #link("https://github.com/fosslife/truthy")[*Truthy*]: cross-platform (desktop + mobile) 2FA manager built with Tauri, backed by encrypted KDBX vaults.
+    - #link("https://github.com/denoland/deno")[*Deno*] (contributor): fixed #link("https://github.com/denoland/deno/pull/7017")[`URLSearchParams.toString()`] browser parity and added #link("https://github.com/denoland/deno/pull/8462")[`cargo-deny`] CI.
+]
