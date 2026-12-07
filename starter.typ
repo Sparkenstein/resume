@@ -76,7 +76,7 @@
 )
 
 = Summary
-Senior full-stack engineer with 10 years building production systems across AI, ed-tech, and developer tooling; most recently built an enterprise AI platform's real-time voice and roleplay pipeline end to end. Open-source author (5,000+ GitHub stars, \#1 on HackerNews) and Deno contributor, hands-on across Rust/Node, React, LLM integrations, and multi-cloud infra.
+Founding engineer and hands-on tech lead with 10 years building production systems across AI, ed-tech, and developer tooling; most recently built an enterprise AI platform's real-time voice and roleplay pipeline end to end. Open-source author (5,000+ GitHub stars, \#1 on HackerNews) and Deno contributor, fluent across Rust/Node, React, LLM integrations, and multi-cloud infra.
 
 = Skills
 #pad(top: 0.3em, bottom: 0.4em)[
@@ -93,10 +93,9 @@ Senior full-stack engineer with 10 years building production systems across AI, 
   project: "reps.ai",
   date: "Feb 2025 - Present",
   details: [
-    - First engineer on an enterprise AI execution-readiness platform; designed and built the core product end to end, owning architecture, infra, and the technical roadmap.
-    - Built the real-time AI roleplay engine (voice, transcription, translation, personas) on Gemini Live and OpenAI.
+    - Built the real-time voice roleplay engine on Gemini Live and OpenAI with transcription, translation, and personas; 350ms p50 / 600ms p95 time-to-first-audio, measured end to end over 30 conversation turns.
     - Designed an AI pipeline that drafts, reviews, and judges roleplays, cutting creation time from 2 days to minutes.
-    - Grew the team to 6 engineers, personally hiring 3; lead it hands-on, owning system design and code review.
+    - Built an agentic pipeline migrating a 200K-LOC legacy UI to a modern design system across web, iOS, and Android codebases, with configurable human-review checkpoints; 20% migrated to date.
   ]
 )
 
@@ -105,7 +104,7 @@ Senior full-stack engineer with 10 years building production systems across AI, 
   project: "Bigspring",
   date: "Nov 2022 - Feb 2025",
   details: [
-    - Cut average API latency from 1s+ to \~50ms on the platform's hot path, sustaining 8K concurrent users #box[(k6 load-tested)] on a 300K-LOC Next.js / Node / GraphQL stack.
+    - Cut average API latency from 1s+ to \~50ms on the hot path by eliminating N+1 queries and adding GraphQL and response caching; load-tested to 8K concurrent users with k6.
     - Designed the multi-tenant infrastructure (isolation, billing, onboarding) powering enterprise deployments for Google and Pfizer; led 10+ engineers across architecture reviews, hiring, and releases.
   ]
 )
