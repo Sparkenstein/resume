@@ -81,9 +81,9 @@ Lead software engineer and former founding engineer with 10 years building produ
 = Skills
 #pad(top: 0.3em, bottom: 0.4em)[
   *Languages:* TypeScript, JavaScript, Rust, Python \
+  *AI:* MCP, Gemini Live API, OpenAI API, real-time voice, agentic workflows, LLM-as-judge evaluation \
   *Frontend:* React, Next.js, Svelte, Astro, Tauri \
   *Backend & Data:* Node.js, GraphQL, FastAPI, Axum, Tokio, PostgreSQL, MongoDB, Redis, WebSockets \
-  *AI:* Gemini Live API, OpenAI API, real-time voice, agentic workflows, LLM-as-judge evaluation \
   *Architecture & Cloud:* AWS, GCP, Docker, multi-tenant systems, API caching, load testing (k6)
 ]
 
